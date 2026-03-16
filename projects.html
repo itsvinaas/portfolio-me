@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Projects & Experience | Soft-Tech Portfolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee2b8c",
+                        "soft-pink": "#fff0f6",
+                        "accent-pink": "#f783ac",
+                        "background-light": "#fafafa",
+                    },
+                    fontFamily: {
+                        "display": ["Outfit", "sans-serif"],
+                        "sans": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    boxShadow: {
+                        'soft-pink': '0 10px 40px -10px rgba(238, 43, 140, 0.15)',
+                    }
+                },
+            },
+        }
+    </script>
+
+    <style type="text/tailwindcss">
+        :root {
+            --soft-pink: #fdf2f8;
+            --accent-pink: #f472b6;
+            --deep-pink: #db2777;
+            --glass-bg: rgba(255, 255, 255, 0.6);
+            --mesh-gradient: radial-gradient(at 0% 0%, hsla(328,100%,94%,1) 0, transparent 50%), 
+                             radial-gradient(at 50% 0%, hsla(328,100%,98%,1) 0, transparent 50%), 
+                             radial-gradient(at 100% 0%, hsla(328,100%,94%,1) 0, transparent 50%);
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #ffffff;
+            color: #1a1a1a;
+            overflow-x: hidden;
+        }
+        .mesh-bg {
+            background: var(--mesh-gradient);
+            background-attachment: fixed;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 1.5rem;
+        }
+        .grid-bg {
+            background-image: radial-gradient(circle at 1px 1px, #fce7f3 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+        .cv-paper {
+            background: white;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+            position: relative;
+        }
+        .glass-pill {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.03);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            box-shadow: 0 8px 32px rgba(244, 114, 182, 0.1);
+        }
+    </style>
+</head>
+<body class="mesh-bg min-h-screen overflow-x-hidden">
+
+<nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 w-max">
+    <div class="glass-pill px-6 py-3 flex items-center gap-8 rounded-full border border-white/50 shadow-xl bg-white/70 backdrop-blur-xl">
+        <div class="flex items-center">
+            <div class="w-9 h-9 rounded-full bg-[#ee2b8c] flex items-center justify-center shadow-lg shadow-pink-200">
+                <span class="material-symbols-outlined text-white text-lg">fluid</span>
+            </div>
+        </div>
+
+        <div class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+            <a class="hover:text-[#ee2b8c] transition-all duration-300" href="index.html">Home</a>
+            <a class="text-[#ee2b8c] hover:text-[#ee2b8c] transition-all duration-300 hidden" href="projects.html">Projects</a>
+            <a class="hover:text-[#ee2b8c] transition-all duration-300" href="stack.html">Stack</a>
+        </div>
+
+        <div class="h-5 w-px bg-slate-200 hidden md:block"></div>
+
+        <a href="stack.html#connect" class="text-xs font-black text-[#ee2b8c] uppercase tracking-widest hover:opacity-60 transition-opacity">
+            Contact
+        </a>
+    </div>
+</nav>
+
+<main class="max-w-7xl mx-auto px-6 pt-32 pb-20 hidden">
+    <header class="mb-16">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-soft-pink border border-primary/10 text-primary text-[10px] font-bold uppercase mb-8">
+            <span class="material-symbols-outlined text-[14px]">auto_awesome</span>
+            <span>4th Semester Informatics Engineering Student</span>
+        </div>
+        <h1 class="text-6xl md:text-7xl font-display font-bold text-slate-900 tracking-tight mb-8">
+            Selected <span class="text-primary">Projects</span> <br/>& Experience.
+        </h1>
+        <p class="text-slate-500 text-xl max-w-2xl font-light">
+            Crafting digital solutions with a focus on <span class="text-slate-800 font-medium italic underline decoration-primary/30">user-centric design</span>.
+        </p>
+    </header>
+
+    <section class="mb-24">
+        <div class="bento-grid">
+            <div class="col-span-12 lg:col-span-8 bg-white rounded-3xl p-8 border border-pink-50 shadow-soft-pink flex flex-col md:flex-row gap-8 min-h-[450px]">
+                <div class="flex-1 flex flex-col">
+                    <span class="text-[10px] font-bold tracking-widest uppercase text-slate-400 mb-2">E-Commerce Architecture</span>
+                    <h3 class="text-4xl font-display font-bold mb-4">LuxeCommerce API</h3>
+                    <p class="text-slate-500 mb-8 leading-relaxed">Headless commerce engine with real-time inventory and secure payments.</p>
+                    <div class="flex flex-wrap gap-2 mb-10 hidden">
+                        <span class="px-3 py-1 bg-soft-pink text-primary text-[10px] font-bold rounded-full uppercase">React</span>
+                        <span class="px-3 py-1 bg-soft-pink text-primary text-[10px] font-bold rounded-full uppercase">Firebase</span>
+                    </div>
+                    <a class="mt-auto flex items-center gap-2 text-sm font-bold hover:text-primary transition-colors" href="#">View Case Study</a>
+                </div>
+                <div class="flex-1 rounded-2xl bg-soft-pink overflow-hidden">
+                    <img src="assets/project-luxe.png" alt="Project" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"/>
+                </div>
+            </div>
+
+            <div class="col-span-12 lg:col-span-4 bg-primary rounded-3xl p-8 shadow-soft-pink text-white flex flex-col">
+                <h3 class="text-2xl font-display font-bold mb-2">Curriculum Vitae</h3>
+                <p class="text-white/80 text-sm mb-6">Preview my journey</p>
+                <div class="cv-paper flex-1 rounded-sm p-4 mb-6">
+                    <div class="w-full h-2 bg-slate-100 mb-2"></div>
+                    <div class="w-3/4 h-2 bg-slate-50 mb-4"></div>
+                    <div class="space-y-3">
+                        <div class="h-8 bg-soft-pink/30 rounded"></div>
+                        <div class="h-8 bg-soft-pink/30 rounded"></div>
+                    </div>
+                </div>
+                <a href="cv-saya.pdf" target="_blank" download>
+                <button class="w-full py-4 bg-white text-primary font-bold rounded-2xl hover:bg-slate-50 transition-colors shadow-lg">
+                    Download PDF
+                </button>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-24">
+        <div class="p-8 rounded-3xl bg-white border border-pink-50 shadow-soft-pink">
+            <span class="text-primary font-bold text-sm">2024</span>
+            <h3 class="text-xl font-display font-bold mt-2">Semester 4: Systems</h3>
+            <p class="text-slate-500 text-sm mt-4">Deep diving into Advanced Algorithms and Cloud Infrastructure.</p>
+        </div>
+        <div class="p-8 rounded-3xl bg-slate-900 text-white md:col-span-2">
+            <span class="text-accent-pink font-bold text-sm">SUMMER 2023</span>
+            <h3 class="text-xl font-display font-bold mt-2">Engineering Intern @ TechStart</h3>
+            <p class="text-slate-400 text-sm mt-4">Migrated legacy systems to modern Next.js architecture using TypeScript.</p>
+        </div>
+    </section>
+
+    <section class="text-center py-20 rounded-[3rem] bg-slate-900 relative overflow-hidden">
+        <div class="relative z-10">
+            <h2 class="text-4xl font-display font-bold text-white mb-6">Let's build something <span class="text-accent-pink">iconic</span>.</h2>
+            <div class="flex justify-center gap-4">
+                <button class="px-8 py-4 bg-primary text-white font-bold rounded-2xl hover:scale-105 transition-all">Get In Touch</button>
+                <button class="px-8 py-4 bg-white/5 border border-white/10 text-white font-bold rounded-2xl">Browse Github</button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="py-12 border-t border-pink-50 text-center">
+    <p class="text-sm text-slate-400">© 2024 Designed & Developed with passion.</p>
+</footer>
+
+</body>
+</html>

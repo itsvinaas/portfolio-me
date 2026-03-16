@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Soft-Tech Portfolio | CS Student</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&family=Fira+Code:wght@300;400&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <style type="text/tailwindcss">
+        @layer base {
+            html {
+                scroll-behavior: smooth;
+            }
+        }
+        :root {
+            --soft-pink: #fdf2f8;
+            --accent-pink: #f472b6;
+            --deep-pink: #db2777;
+            --glass-bg: rgba(255, 255, 255, 0.6);
+            --mesh-gradient: radial-gradient(at 0% 0%, hsla(328,100%,94%,1) 0, transparent 50%), 
+                             radial-gradient(at 50% 0%, hsla(328,100%,98%,1) 0, transparent 50%), 
+                             radial-gradient(at 100% 0%, hsla(328,100%,94%,1) 0, transparent 50%);
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #ffffff;
+            color: #1a1a1a;
+            overflow-x: hidden;
+        }
+        .mesh-bg {
+            background: var(--mesh-gradient);
+            background-attachment: fixed;
+        }
+        .glass-pill {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.03);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            box-shadow: 0 8px 32px rgba(244, 114, 182, 0.1);
+        }
+        .asymmetric-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 1.5rem;
+        }
+        .heading-xl {
+            font-family: 'Outfit', sans-serif;
+            letter-spacing: -0.04em;
+        }
+        .badge-soft {
+            @apply px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest border;
+            background: rgba(255, 255, 255, 0.5);
+            border-color: rgba(244, 114, 182, 0.2);
+            color: #db2777;
+        }
+        .pink-glow {
+            box-shadow: 0 0 20px rgba(244, 114, 182, 0.15);
+        }
+        .code-watermark {
+            font-family: 'Fira Code', monospace;
+            pointer-events: none;
+            user-select: none;
+            opacity: 0.04;
+            color: #db2777;
+            font-size: 0.75rem;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body class="mesh-bg min-h-screen">
+
+<nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 w-max">
+    <div class="glass-pill px-6 py-3 flex items-center gap-8 rounded-full border border-white/50 shadow-xl bg-white/70 backdrop-blur-xl">
+        <div class="flex items-center">
+            <div class="w-9 h-9 rounded-full bg-[#ee2b8c] flex items-center justify-center shadow-lg shadow-pink-200">
+                <span class="material-symbols-outlined text-white text-lg">fluid</span>
+            </div>
+        </div>
+
+        <div class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+            <a class="text-[#ee2b8c] hover:text-[#ee2b8c] transition-all duration-300" href="index.html">Home</a>
+            <a class="hover:text-[#ee2b8c] transition-all duration-300 hidden" href="projects.html">Projects</a>
+            <a class="hover:text-[#ee2b8c] transition-all duration-300" href="stack.html">Stack</a>
+        </div>
+
+        <div class="h-5 w-px bg-slate-200 hidden md:block"></div>
+
+        <a href="stack.html#connect" class="text-xs font-black text-[#ee2b8c] uppercase tracking-widest hover:opacity-60 transition-opacity">
+            Contact
+        </a>
+    </div>
+</nav>
+
+<main class="max-w-7xl mx-auto px-6 pt-32 pb-20">
+    <div class="asymmetric-grid mb-24">
+        <div class="col-span-12 lg:col-span-7 flex flex-col justify-center gap-8">
+            <div class="flex gap-3">
+                <span class="badge-soft">Semester 04</span>
+                <span class="badge-soft">Informatics Engineering Student</span>
+            </div>
+            <h1 class="heading-xl text-6xl md:text-8xl font-extrabold leading-[0.9] text-slate-900">
+                Shevina <br/>
+                <span class="text-pink-500">Aulia</span> <br/>
+                Sherilska
+            </h1>
+            <p class="max-w-md text-lg text-gray-500 leading-relaxed font-light">
+                Fusing clean logic with visual precision. Informatics student with a passion for seamless engineering.
+            </p>
+            <div class="flex items-center gap-6">
+                <a href="stack.html" class="bg-slate-900 text-white px-8 py-4 rounded-full text-sm font-bold hover:bg-pink-600 transition-all shadow-xl shadow-pink-200/50">
+                    View Stack
+                </a>
+            </div>
+        </div>
+        
+        <div class="col-span-12 lg:col-span-5 relative">
+            <div class="glass-card rounded-[2.5rem] p-8 aspect-[4/5] flex items-center justify-center relative overflow-hidden">
+                <img alt="Hero Image" class="w-full h-full object-cover rounded-[1.5rem] opacity-90 transition-all duration-700" src="foto_profile.jpg"/>
+                <div class="absolute bottom-6 left-6 right-6 glass-pill p-4 rounded-2xl flex items-center justify-between">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-pink-100 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-pink-600">dataset</span>
+                        </div>
+                        <div>
+                            <p class="text-[10px] font-bold text-pink-600 uppercase">Current Focus</p>
+                            <p class="text-xs font-semibold">Full-stack Development</p>
+                        </div>
+                    </div>
+                    <span class="material-symbols-outlined text-pink-300">verified</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="mb-24 relative">
+        <div class="absolute inset-0 code-watermark overflow-hidden py-10">
+            <pre>
+class Semester4 {
+  constructor() {
+    this.status = "In Progress";
+    this.focus = "Architectural Integrity";
+  }
+}
+            </pre>
+        </div>
+        <div class="relative z-10 glass-card rounded-[3rem] p-10 border-white/40">
+            <h2 class="heading-xl text-4xl font-bold text-slate-900 mb-8 text-center">Current Learning & Goals</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="glass-card pink-glow p-6 rounded-3xl border-pink-100/50 hover:translate-y-[-4px] transition-all">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-pink-50 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-pink-500">database</span>
+                        </div>
+                        <span class="badge-soft">CORE</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-slate-800">Database Systems</h4>
+                    <div class="mt-4 h-1.5 w-full bg-pink-50 rounded-full overflow-hidden">
+                        <div class="h-full bg-pink-400 rounded-full" style="width: 65%"></div>
+                    </div>
+                </div>
+                <div class="glass-card pink-glow p-6 rounded-3xl border-pink-100/50 hover:translate-y-[-4px] transition-all">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-pink-50 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-pink-500">web</span>
+                        </div>
+                        <span class="badge-soft">INTERFACE</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-slate-800">Web Development</h4>
+                    <div class="mt-4 h-1.5 w-full bg-pink-50 rounded-full overflow-hidden">
+                        <div class="h-full bg-pink-400 rounded-full" style="width: 80%"></div>
+                    </div>
+                </div>
+                <div class="glass-card pink-glow p-6 rounded-3xl border-pink-100/50 hover:translate-y-[-4px] transition-all">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-pink-50 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-pink-500">ad_units</span>
+                        </div>
+                        <span class="badge-soft">SYSTEMS</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-slate-800">Mobile Programming</h4>
+                    <div class="mt-4 h-1.5 w-full bg-pink-50 rounded-full overflow-hidden">
+                        <div class="h-full bg-pink-400 rounded-full" style="width: 45%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="max-w-7xl mx-auto px-6 py-12 border-t border-pink-100/50 mt-12">
+    <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+        <div class="flex items-center gap-4">
+            <div class="w-10 h-10 rounded-xl bg-slate-900 flex items-center justify-center">
+                <span class="material-symbols-outlined text-white">keyboard_command_key</span>
+            </div>
+            <p class="text-xs font-bold tracking-widest text-slate-900 uppercase">Informatics Engineering Student // Designer</p>
+        </div>
+        <div class="flex gap-12">
+            <a class="text-[10px] font-bold uppercase tracking-tighter hover:text-pink-600 transition-colors" href="https://github.com/itsvinaas" target="_blank">GitHub</a>
+            <a class="text-[10px] font-bold uppercase tracking-tighter hover:text-pink-600 transition-colors" href="www.linkedin.com/in/vina-as-31bb11274" target="_blank">LinkedIn</a>
+        </div>
+        <p class="text-[10px] text-gray-400 uppercase">© COMPILED BY SHEVINA AULIA SHERILSKA</p>
+    </div>
+</footer>
+
+</body>
+</html>
